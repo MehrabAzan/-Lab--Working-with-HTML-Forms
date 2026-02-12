@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <link href="reset.css" rel="stylesheet" type="text/css" />
+  <link href="styles.css" rel="stylesheet" type="text/css" />
+  <link href="reset-webview.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+  <h1>Submit a Song Request 🗳</h1>
+    <!--Add form elements here-->
+    <form id="songRequests">
+      <label for="name">Name:</label>
+      <input id="name" type="text" style="margin: 10px 0px 10px 0px;" placeholder="Enter requester's name">
+      <label for="song">Song:</label>
+      <input id="song" type="text" style="margin: 10px 0px 10px 0px;" placeholder="Enter the song title">
+      <label for="artist">Artist:</label>
+      <input id="artist" type="text" style="margin: 10px 0px 10px 0px;" placeholder="Enter the artist name">
+      <label for="passphrase">Passphrase:</label>
+      <input id="passphrase" type="text" style="margin: 10px 0px 10px 0px;">
+      <label for="date">Date:</label>
+      <input id="date" type="text" style="margin: 10px 0px 10px 0px;">
+      <div class="radio">
+        <input type="radio" id="r&b" name="genre" value="R&B">
+        <label for="r&b">R&B</label><br>
+        <input type="radio" id="hip-hop" name="genre" value="Hip-Hop">
+        <label for="hip-hop">Hip-Hop</label><br>
+        <input type="radio" id="other" name="genre" value="Other">
+        <label for="other">Other</label>
+      </div>
+      <input class="submit" type="submit">
+    </form>
+    <div class="optional">
+
+    </div>
+  <script src="script.js"></script>
+</body>
+</html>
